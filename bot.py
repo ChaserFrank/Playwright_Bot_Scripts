@@ -7,11 +7,11 @@ avoid detection. The bot is designed to simulate real user interactions for test
 collection purposes.
 
 Features:
-- Human-like scrolling and clicking.
-- Random delays to mimic human behavior.
-- Proxy support for IP rotation.
-- Multi-threading for scalability.
-- Logging for activity tracking.
+1. Human-like scrolling and clicking.
+2. Random delays to mimic human behavior.
+3. Proxy support for IP rotation.
+4. Multi-threading for scalability.
+5. Logging for activity tracking.
 
 Usage:
 1. Install dependencies: `pip install playwright faker`

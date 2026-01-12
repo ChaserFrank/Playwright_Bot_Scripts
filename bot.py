@@ -12,12 +12,6 @@ Features:
 3. Proxy support for IP rotation.
 4. Multi-threading for scalability.
 5. Logging for activity tracking.
-
-Usage:
-1. Install dependencies: `pip install playwright faker`
-2. Install Playwright browsers: `playwright install`
-3. Run the script: `python playwright_bot.py`
-
 """
 
 import time
@@ -37,7 +31,7 @@ logging.basicConfig(
     format="%(asctime)s - %(levelname)s - %(message)s",
 )
 
-# List of proxies (replace with your proxies)
+#List of proxies (replace with your proxies)
 PROXIES = [
     "http://proxy1:port",
     "http://proxy2:port",
@@ -51,8 +45,8 @@ def human_like_scroll(page):
     Args:
         page: The Playwright page object to interact with.
     """
-    scroll_pause_time = random.uniform(0.5, 2)  # Random pause between scrolls
-    scroll_amount = random.randint(200, 800)  # Random scroll amount
+    scroll_pause_time = random.uniform(0.5, 2)  #Random pause between scrolls
+    scroll_amount = random.randint(200, 800)  #Random scroll amount
 
     for _ in range(random.randint(3, 6)):  # Scroll 3-6 times
         page.mouse.wheel(0, scroll_amount)
